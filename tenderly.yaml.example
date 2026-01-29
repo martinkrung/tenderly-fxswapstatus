@@ -1,0 +1,13 @@
+account_id: "your-account-id"
+actions:
+  your-username/fxswap-read:
+    runtime: v2
+    sources: fxswap-read
+    specs:
+      readRefuelStatus:
+        description: Read refuel status from FXswap pool
+        function: fxswapRead:readRefuelStatus
+        trigger:
+          type: periodic
+          periodic:
+            cron: "10 */12 * * *"

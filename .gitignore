@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+*.js
+*.js.map
+*.d.ts
+
+# Environment & secrets
+.env
+.env.*
+tenderly.yaml
+
+# Logs
+*.log
+
+# Lock files
+package-lock.json
+
+# IDE & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
